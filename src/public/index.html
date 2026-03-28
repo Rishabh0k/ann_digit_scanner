@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digit Scanner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="camera-section">
+            <h2>Live Scanner</h2>
+            
+            <div class="video-wrapper">
+                <video id="video" autoplay playsinline></video>
+                <div class="scanner-box"></div>
+            </div>
+
+            <div class="stable-prediction">
+                <h3>Stable Prediction</h3>
+                <div id="stableDigit" class="digit-display">-</div>
+            </div>
+
+            <canvas id="processCanvas" width="28" height="28" style="display:none;"></canvas>
+            <p class="status">Status: <span id="statusText">Waiting...</span></p>
+        </div>
+
+        <div class="chart-section">
+            <h2>Prediction Probability</h2>
+            <div id="barChart">
+                </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
